@@ -1,0 +1,49 @@
+{
+  "implied_output_share_of_bill_pct": {
+    "total_cut_20pct": 50.0,
+    "total_cut_25pct": 62.5,
+    "total_cut_30pct": 75.0
+  },
+  "defined_turns": {
+    "lookup_20k_in_2k_out": {
+      "before_usd": 0.045,
+      "after_40pct_output_cut_usd": 0.039,
+      "saving_pct": 13.3,
+      "output_share_pct": 33.3
+    },
+    "scoped_edit_100k_in_20k_out": {
+      "before_usd": 0.3,
+      "after_40pct_output_cut_usd": 0.24,
+      "saving_pct": 20.0,
+      "output_share_pct": 50.0
+    },
+    "deep_task_500k_in_50k_out": {
+      "before_usd": 1.125,
+      "after_40pct_output_cut_usd": 0.975,
+      "saving_pct": 13.3,
+      "output_share_pct": 33.3
+    },
+    "output_heavy_50k_in_50k_out": {
+      "before_usd": 0.45,
+      "after_40pct_output_cut_usd": 0.3,
+      "saving_pct": 33.3,
+      "output_share_pct": 83.3
+    }
+  },
+  "swarm_25_testers_scoped_edit": {
+    "per_tester_usd": 0.3,
+    "fleet_usd": 7.5,
+    "fleet_after_output_cut_usd": 6.0,
+    "hundred_swarms_usd": 750.0
+  },
+  "arena_median_check": {
+    "helium_usd": 1.25,
+    "larger_models_usd": 2.42,
+    "helium_share_of_larger_pct": 51.7,
+    "implied_hydrogen_median_usd": 1.51
+  },
+  "full_window": {
+    "1m_input_usd": 1.5,
+    "500k_in_500k_out_usd": 4.5
+  }
+}
